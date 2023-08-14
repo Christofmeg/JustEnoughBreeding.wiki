@@ -1,6 +1,6 @@
 Welcome to the JustEnoughBreeding wiki!
 
-
+---
 
 #### Mod Integrations
 * This mod interacts with all listed mods across various versions. The tables in each section display the game version with the highest number of interactions.
@@ -9,5 +9,5 @@ Welcome to the JustEnoughBreeding wiki!
 
 
 
-* * *
+---
 Wiki is under development, thank you for understanding :)
