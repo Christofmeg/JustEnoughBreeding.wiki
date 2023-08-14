@@ -1,3 +1,7 @@
+All listed mods have been integrated into Forge 1.16.2-1.16.5, but are based on their 1.19.2 release. Please note that there might have been changes to breeding catalysts for each mob throughout the versions. If you find any issues please report them.
+
+**X** = versions available at the time of typing
+
 | Mod | 1.16.2 Forge | 1.16.3 Forge | 1.16.4 Forge | 1.16.5 Forge |
 |-----|:-----------:|:-----------:|:-----------:|:-----------:|
 | [Apple Cows](https://www.curseforge.com/minecraft/mc-mods/apple-cows) |||||
@@ -23,3 +27,5 @@
 | [YDM's Glare](https://www.curseforge.com/minecraft/mc-mods/ydms-glare) |||||
 | [YDM's Ostrich](https://www.curseforge.com/minecraft/mc-mods/ydms-ostrich) |||||
 | [YDM's Red Panda](https://www.curseforge.com/minecraft/mc-mods/ydms-red-panda) |||||
+
+**Last updated: 14th Aug 2023**
