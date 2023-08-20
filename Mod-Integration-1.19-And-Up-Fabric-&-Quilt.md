@@ -4,7 +4,7 @@ All listed mods have been integrated into Fabric 1.19-1.19.2, but are based on t
 
 **O** = versions available but not supported by this mod yet
 
-| Mod | 1.19 Fabric | 1.19.1 Fabric| 1.19.2 Fabric| 1.19.3 Fabric| 1.19.4 Fabric| 1.20 Fabric| 1.20.1 Fabric|
+| Mod | 1.19 Fabric & Quilt | 1.19.1 Fabric & Quilt | 1.19.2 Fabric & Quilt| 1.19.3 Fabric | 1.19.4 Fabric | 1.20 Fabric | 1.20.1 Fabric |
 |-----|:-----------:|:-----------:|:-----------:|:-----------:|:----------:|:------------:|:-------------:|
 | [Caracal Mod](https://www.curseforge.com/minecraft/mc-mods/caracal-mod) | X | X | X | X | O | O | O |
 | [Duckling](https://www.curseforge.com/minecraft/mc-mods/duckling) | X | X | X | | | O | O |
