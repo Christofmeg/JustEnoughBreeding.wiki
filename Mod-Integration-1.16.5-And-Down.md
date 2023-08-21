@@ -4,28 +4,28 @@ All listed mods have been integrated into Forge 1.16.2-1.16.5, but are based on 
 
 | Mod | 1.16.2 Forge | 1.16.3 Forge | 1.16.4 Forge | 1.16.5 Forge |
 |-----|:-----------:|:-----------:|:-----------:|:-----------:|
-| [Apple Cows](https://www.curseforge.com/minecraft/mc-mods/apple-cows) ||| X | X |
-| [Aquaculture 2](https://www.curseforge.com/minecraft/mc-mods/aquaculture) || X | X | X |
-| [Blue Skies](https://www.curseforge.com/minecraft/mc-mods/blue-skies) |||| X |
-| [Caracal Mod](https://www.curseforge.com/minecraft/mc-mods/caracal-mod) | X | X | X | X |
+| [Apple Cows](https://www.curseforge.com/minecraft/mc-mods/apple-cows) ||| ✅ | ✅ |
+| [Aquaculture 2](https://www.curseforge.com/minecraft/mc-mods/aquaculture) || ✅ | ✅ | ✅ |
+| [Blue Skies](https://www.curseforge.com/minecraft/mc-mods/blue-skies) |||| ✅ |
+| [Caracal Mod](https://www.curseforge.com/minecraft/mc-mods/caracal-mod) | ✅ | ✅ | ✅ | ✅ |
 | [Duckling](https://www.curseforge.com/minecraft/mc-mods/duckling) |||||
 | [Ecologics](https://www.curseforge.com/minecraft/mc-mods/ecologics) |||||
-| [Frozen Up](https://www.curseforge.com/minecraft/mc-mods/frozen-up) ||| X | X |
-| [Greek Fantasy](https://www.curseforge.com/minecraft/mc-mods/greek-fantasy) || X | X | X |
+| [Frozen Up](https://www.curseforge.com/minecraft/mc-mods/frozen-up) ||| ✅ | ✅ |
+| [Greek Fantasy](https://www.curseforge.com/minecraft/mc-mods/greek-fantasy) || ✅ | ✅ | ✅ |
 | [Lil' Wings](https://www.curseforge.com/minecraft/mc-mods/lil-wings) |||||
-| [Marine Iguana](https://www.curseforge.com/minecraft/mc-mods/marine-iguana) |||| X |
+| [Marine Iguana](https://www.curseforge.com/minecraft/mc-mods/marine-iguana) |||| ✅ |
 | [Naturalist](https://www.curseforge.com/minecraft/mc-mods/naturalist) |||||
-| [Snow Pig (Forge)](https://www.curseforge.com/minecraft/mc-mods/snow-pig) ||| X | X |
+| [Snow Pig (Forge)](https://www.curseforge.com/minecraft/mc-mods/snow-pig) ||| ✅ | ✅ |
 | [Snuffles](https://www.curseforge.com/minecraft/mc-mods/snuffles) |||||
 | [Sophisticated wolves](https://www.curseforge.com/minecraft/mc-mods/sophisticated-wolves) |||||
-| [Steve's Vanilla](https://www.curseforge.com/minecraft/mc-mods/steves-vanilla) |||| X |
+| [Steve's Vanilla](https://www.curseforge.com/minecraft/mc-mods/steves-vanilla) |||| ✅ |
 | [The Ducks](https://www.curseforge.com/minecraft/mc-mods/ydms-ducks-mod) |||||
-| [The Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest) |||| X |
+| [The Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest) |||| ✅ |
 | [Ulterlands: Worlds Apart](https://www.curseforge.com/minecraft/mc-mods/the-ulterlands) |||||
-| [Waddles](https://www.curseforge.com/minecraft/mc-mods/waddles) || X | X | X |
-| [YDM's Fennec Fox](https://www.curseforge.com/minecraft/mc-mods/ydms-fennec-fox) |||| X |
+| [Waddles](https://www.curseforge.com/minecraft/mc-mods/waddles) || ✅ | ✅ | ✅ |
+| [YDM's Fennec Fox](https://www.curseforge.com/minecraft/mc-mods/ydms-fennec-fox) |||| ✅ |
 | [YDM's Glare](https://www.curseforge.com/minecraft/mc-mods/ydms-glare) |||||
-| [YDM's Ostrich](https://www.curseforge.com/minecraft/mc-mods/ydms-ostrich) |||| X |
-| [YDM's Red Panda](https://www.curseforge.com/minecraft/mc-mods/ydms-red-panda) |||| X |
+| [YDM's Ostrich](https://www.curseforge.com/minecraft/mc-mods/ydms-ostrich) |||| ✅ |
+| [YDM's Red Panda](https://www.curseforge.com/minecraft/mc-mods/ydms-red-panda) |||| ✅ |
 
 **Last updated: 14th Aug 2023**
