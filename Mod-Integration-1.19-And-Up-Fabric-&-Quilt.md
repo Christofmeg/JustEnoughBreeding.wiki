@@ -1,6 +1,5 @@
 All listed mods have been integrated into Fabric and Quilt 1.19-1.20.1, but are based on their 1.19.2 release. Please note that there might have been changes to breeding catalysts for each mob throughout the versions. If you find any issues please report them.
 
-
 | Mod | 1.19 Fabric & Quilt | 1.19.1 Fabric & Quilt | 1.19.2 Fabric & Quilt| 1.19.3 Fabric | 1.19.4 Fabric | 1.20 Fabric | 1.20.1 Fabric |
 |-----|:-----------:|:-----------:|:-----------:|:-----------:|:----------:|:------------:|:-------------:|
 | [Caracal Mod](https://www.curseforge.com/minecraft/mc-mods/caracal-mod) | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
