@@ -1,6 +1,6 @@
 # JustEnoughBreeding Integration Generator
 
-The **JustEnoughBreeding Integration Generator** is a web-based tool that helps you quickly create valid JSON recipes for [JustEnoughBreeding](https://github.com/YourRepoHere).  
+The **JustEnoughBreeding Integration Generator** is a web-based tool that helps you quickly create valid JSON recipes for [JustEnoughBreeding](https://github.com/Christofmeg/JustEnoughBreeding).  
 Instead of writing JSON by hand, you can use this form to define mobs, inputs, outputs, and special conditions, then export a ready-to-use file.
 
 ---
