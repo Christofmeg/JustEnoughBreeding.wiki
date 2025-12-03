@@ -15,6 +15,7 @@ Instead of writing JSON by hand, you can use this form to define mobs, inputs, o
    - `breeding`
    - `taming`
    - `temper`
+   - `transformation`
    - `trusting`
 
 2. **Set Mod & Mob IDs**  
